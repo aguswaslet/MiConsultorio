@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="formAgregarProfesional">
+    <div class="collapse mb-4" id="formAgregar">
+        <div class="card card-body">
+            <form th:action="@{/nuevoProfesional}" method="post">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input type="text" class="form-control" id="nombre" name="nombreProfesional" required>
+                </div>
+                <div class="mb-3">
+                    <label for="apellido" class="form-label">Apellido</label>
+                    <input type="text" class="form-control" id="apellido" name="apellidoProfesional" required>
+                </div>
+                <div class="mb-3">
+                    <label for="telefono" class="form-label">Teléfono</label>
+                    <input type="text" class="form-control" id="telefono" name="telefonoProfesional" required>
+                </div>
+                <div class="mb-3">
+                    <label for="dni" class="form-label">DNI</label>
+                    <input type="text" class="form-control" id="dni" name="dniProfesional" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Guardar Profesional</button>
+            </form>
+        </div>
+    </div>
+</div>
+</body>
+</html>
